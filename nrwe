@@ -1,0 +1,28 @@
+try preparign a  workflow of a  langraph based chatbot , which is aimed to be working as an assistant for insurance advisor, in which teh insurance advisor will give input questions regarding a user approaching him to guide him to whichever policy he shoulld take and with what approval rates premium rates that can be given back. 
+
+so like the rules engine of what to ask next for a  given question, say like customer have asthma , then what next like do he smoke ? consume alcohol, such type of information can be given retreived , ie,those questions can be retrieved from the database stored procedure, there is  a procedure named getquestionsresponseanswer, which when given an xml formatted quesiton output with the next question. and there is an another procedure getassessment which when given input xml with all the questions and answered so far can output the assessment results. 
+
+so we already have the 2 procedure s one for quesiton retrieval one at a time. 
+and another for answer retrival from teh whole q and a xml input. so considering this we need to create a conversational kind of chatbot, 
+
+so how can we arrange the nodes of langraph ? is that itself  the recommended way of flow ? 
+
+like the user input maybe related to say hi, start with hi, a customer approached me ? 
+
+that kind of wuestions should be handeld right ? and then we need some preliminary informations like smoking, alcohold, or gender age etc.. before even starting a  case right  ?
+
+so there should be a node for handling those conditiions ? 
+
+and then also after getting those informations , sometime teh advisor can mention himslef that hte cusotmer is having breathing problem in chat , then the questions to be finded , the ccategory is all set righgt .. sometimes the user may just provide basic information and not tell anything to chatbot, so the chatbot should ask some questions right to know what exactyl is the condiont the customer is going throguh maybe ?so some node hsould handle those scenarios right ? 
+
+also the starting point to find the relavant queries can be different as well right like a  customer may have asthma + family background, so on the first go the advisor may be mentioning about asthma condiiotns alone , not family background , so how can we handle them , like quesitons can also be asked on basis of family background as well. so how exactly are we going to set an entry point like that so not only the prev cases questions and assemennt come into picture but also the other case related thisn can also get considered into? 
+
+then we neeed to call the procedure wiht relevant inputs to find the output, so in this phase, if the answer is or the cutomer input to chatscreen is a kind of bit off or like if it is something correcting the previous reposne, then that things should be handled .
+also  the questions and answers are deterministic ones which the procedures may expect, but hte natural language kindof interaction should  be the advisor be talking in, so how thts goign to be considered is something to be considered.
+
+and then finally once all thinfs are answered we would need ot call the procedure for answer assesment to get abck with the real repsones . so how many node,s and how these nodes talk with each other,
+
+how can we adkjust he in between queries, or already answered questions information even before the quesitons comes in should be considered. .
+
+
+let em ssay thta we are not storing any cutomer information at any time, teh underwritter will be able to chat with teh conversation bot reagrding a new customer everytime . thats how its working
